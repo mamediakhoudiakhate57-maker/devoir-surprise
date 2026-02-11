@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(247, 246, 246);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 10px;
+    position: fixed;
+
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+
+
+}
+
+li a {
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+
+}
+
+.div {
+    display: flex;
+}
+
+header {
+    background-color: rgb(229, 225, 225);
+    height: 100px;
+}
+
+.img-hello {
+    height: 100px;
+}
+
+li a:hover {
+    color: red;
+    letter-spacing: 0.2em;
+}
+
+.div button {
+    background-color: aliceblue;
+}
+
+.form {
+    display: flex;
+}
+
+.group {
+    display: flex;
+
+}
+
+.center {
+    text-align: center;
+}
+
+.content-left img {
+    width: 150px;
+    height: 150px;
+    border-radius: 5px;
+
+}
+
+.img-logo img {
+    margin-left: 40%;
+    position: relative;
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+}
+
+
+.profil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button1 {
+    background-color: red;
+    color: white;
+    height: 45px;
+    border-radius: 6px;
+    width: 150px;
+}
+
+.button2 {
+    background-color: white;
+    color: red;
+    height: 45px;
+    border-radius: 6px;
+    width: 150px;
+}
+
+.button3 {
+    text-align: center;
+    background-color: red;
+    color: white;
+    width: 200px;
+    border-radius: 6px;
+}
+
+.client {
+    display: flex;
+
+}
+
+.contact {
+    display: flex;
+    gap: 30px;
+}
+
+.lot {
+    color: gray;
+}
+
+.lot1 {
+    color: gray;
+}
+
+.content-right {
+    display: flex;
+}
+
+.position {
+    width: 400px;
+    margin-left: 45%;
+}
+
+.droite1 {
+    max-width: 90%;
+    margin-left: 40%;
+    position: relative;
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+}
+
+
+.color {
+    color: rgb(159, 157, 157);
+}
+
+body {
+    background-color: rgb(245, 241, 241)
+}
+
+.bas {
+    color: red;
+}
+
+.fin {
+    display: flex;
+    gap: 200px;
+}
+
+.group {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border: 1px solid #000;
+    padding: 20px;
+}
+
+.gauche1 {
+    margin-right: 40px;
+}
+
+.droite1 {
+    margin-left: 60%;
+    top: -400px;
+
+}
